@@ -1,0 +1,32 @@
+/* The Clockwork Lighthouse — page chrome only. The game itself draws on canvas. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #10131f;
+  height: 100%;
+}
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+#stage {
+  width: min(1280px, 100vw);
+}
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #1a2036;
+  cursor: default;
+  border-radius: 6px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6);
+}
+#hint {
+  color: #8f97b8;
+  font-size: 13px;
+  text-align: center;
+  padding: 10px 0 0;
+  letter-spacing: 0.04em;
+}
